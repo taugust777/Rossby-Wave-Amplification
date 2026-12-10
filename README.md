@@ -50,11 +50,17 @@ Using upper-level data allows us to better track the Rossby wave amplification o
 
 The beginning days of January in 2020 brought about a Rossby wave amplification event, which played a role in both the structure and evolution of the midlatitude jet stream.  The alteration of this jet stream set up a storm event along the southeastern portion of the United States.  This frontal passage could be adequately tracked with the use of 500mb geopotential heights, winds, and vorticity.  This overlay provides details on the key features of this amplification event’s effect on the jet stream and shows how the strong frontal passage developed on January 3rd and January 4th.
 
+## Other Ideas
+1. Analysis is not just limited to this event.  This code can be adapted for other dates and events
+2. Other variables can also easily be incorporated into the coding workflow
+
 ## References for Use
-Alex DeCaria. (2021). ESCI 342 lesson 12: Vorticity. Millersville University Vorticity Notes
-European Centre for Medium-Range Weather Forecasts. (2026). Copernicus Climate Data Store
-(CDS). Copernicus Climate Data Store
-Geoffrey K. Vallis. (2017). Atmospheric and oceanic fluid dynamics: Fundamentals and largescale circulation (2nd ed.). Cambridge University Press.
-WPC (2020). Surface analysis archive for January 4, 2020. WPC Surface Analysis Archive 
+1. Alex DeCaria. (2021). ESCI 342 lesson 12: Vorticity. Millersville University Vorticity Notes
+
+2. European Centre for Medium-Range Weather Forecasts. (2026). Copernicus Climate Data Store (CDS). Copernicus Climate Data Store
+
+3. Geoffrey K. Vallis. (2017). Atmospheric and oceanic fluid dynamics: Fundamentals and largescale circulation (2nd ed.). Cambridge University Press.
+
+4. WPC (2020). Surface analysis archive for January 4, 2020. WPC Surface Analysis Archive 
 
 
