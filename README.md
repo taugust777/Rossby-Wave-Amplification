@@ -4,7 +4,23 @@ In early January of 2020, a well-documented Rossby wave amplification event occu
 
 ## Data
 
-All data retrieved for this event were obtained from the “Copernicus Climate Data Store” from the “ERA5 hourly data on pressure levels” product. The variables obtained include geopotential, zonal winds, meridional winds, and temperature, all for the 500mb pressure level. The timeframe chosen was January 2nd, 2020, at 00 UTC to January 5th, 2020, at 18 UTC; However, for this study, the period from January 3rd at 00 UTC to January 4th at 00 UTC is of particular interest (see "Data" folder for details).
+All data retrieved for this event were obtained from the “Copernicus Climate Data Store” from the “ERA5 hourly data on pressure levels” product.  The variables obtained include geopotential, zonal winds, meridional winds, and temperature, all for the 500mb pressure level (see "Data" folder for details).  The timeframe chosen was January 2nd, 2020, at 00 UTC to January 5th, 2020, at 18 UTC; However, for this study, the period from January 3rd at 00 UTC to January 4th at 00 UTC is of particular interest.
 
+## Variables
+
+The geopotential ($\Phi$) data obtained from this archive provide a challenge in mapping the structure of the troughs and ridges associated with this event. To get a better and clearer picture of trough and ridge amplification, geopotential heights (Z) can be utilized. This is a simple calculation:
+
+$$
+Z = \frac{\Phi}{g}
+$$
+
+where g is the acceleration due to gravity.  Utilizing geopotential heights allows for better tracking of trough and ridge amplification.  Higher geopotential heights are representative of ridges, or warm air pushing northward, while lower geopotential heights are representative of troughs or colder air pushing southward.  These contours can become very deep and oriented almost north-south, which signifies Rossby wave amplification.  In addition, wind speeds are important as they help provide both the location and strength of the jet
+stream.  The entrance and exit of the “jet streaks,” or maximum wind speeds, play a crucial role in forcing vertical motion, which is what creates the surface lows or highs associated with these jet stream amplifications.  Finally, vorticity allows for diagnosis of spin and vertical motion in the atmosphere.  For synoptic-scale events like this one, the vertical component of the vorticity is the primary focus:
+
+$$
+\zeta = \frac{\partial v}{\partial x} - \frac{\partial u}{\partial y}
+$$
+
+where u and v are the zonal and meridional components of the wind, respectively.  Positive vorticity is commonly found in troughs, which leads to rising air and thus the formation of clouds and potentially storms, while negative vorticity is found in ridges and signifies sinking motion or clearer weather conditions.
 
 
