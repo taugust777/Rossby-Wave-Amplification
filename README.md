@@ -28,4 +28,33 @@ where u and v are the zonal and meridional components of the wind, respectively.
 
 ## Results
 
+Surface analysis for January 3rd, 2020, at 00 UTC shows a strong frontal passage moving through the southeastern part of the United States (figure below).  This frontal system is associated with a low-pressure system bringing heavy rainfall.
+
+![Surface analysis/radar composite map for 00 UTC January 3rd, 2020.  A strong low-pressure system is centered of the southeastern United States, associated with heavy rainfall](/Figures/Surface1_03.png)
+
+An overlay of 500mb geopotential heights, winds, and vorticity is shown in the figure below.  Several key features are noticeable in this setup.  First, the strong trough centered over Texas is indicative of colder air pushing southward, which is verified by the surface map above, where a cold front is seen moving over Texas associated with the system.  The strongest wind vectors in the figure below are seen coming off the trough over the main area of the storm.  These “jet streaks” indicate the strong vertical motion for this storm system.  Smaller pockets of positive vorticity are evident; however, along the ridge, negative values are prevalent, which indicates this storm is beginning to weaken.
+
+![500mb Geopotential height values (in m), 500mb wind vectors (arrows; m/s), and 500 mb vorticity values (shaded; /s) for 00 UTC on January 3rd, 2020.  These features show a clearly defined trough over Texas pushing east.](/Figures/GH_W_V_1_03.png)
+
+Surface analysis for January 4th, 2020, at 00 UTC supports the notion of a weakening system, as seen in the previous figure with the negative vorticity values.  The system has propagated further east and is noticeably more disorganized and beginning to weaken.  A strong low pressure is still present along with the cold front as well as seen in the previous analysis.
+
+![Surface analysis/radar composite map for 00 UTC January 4th, 2020.  A low-pressure system is still evident, although now slightly more disorganized](/Figures/Surface1_04.png)
+
+The figure below shows the overlay of 500mb geopotential heights, winds, and vorticity for January 4th, 2020, at 00 UTC.  Upon analysis, a clear trough is still present and has shifted further to the east; however, it is now associated with strong negative vorticity values.  This further demonstrates the weakening of this system.  Wind values are also not as strong as they were previously, indicating weaker vertical motion, which is also a contributing factor to the weakening of this system.
+
+![500mb Geopotential height values (in m), 500mb wind vectors (arrows; m/s), and 500 mb vorticity values (shaded; /s) for 00 UTC on January 4th, 2020](/Figures/GH_W_V_1_04.png)
+
+Using upper-level data allows us to better track the Rossby wave amplification of the jet stream as was present in this event.  The strong trough in eastern Texas brought colder air towards the south, which was accompanied by strong upper-level winds leading to vertical motion.  This then led to the formation of a strong low-pressure system for the line of storms seen on January 3rd and January 4th. To better understand the full impacts of this amplification event and how it led to the formation of a strong storm system, a Hovmoller plot is utilized and shown below.  Hovmöller plots track the jet stream amplification by mapping time vs. longitude to help visualize the Rossby wave movement and intensification.  Looking at the plot for January 3rd, 2020, it is seen that out west high geopotential values are present, which signifies a ridge.  Also, lower values of geopotential are seen from the 110 to 90-degree longitude, which indicate a trough.  Shifting focus now to January 4th, 2020, at 00 UTC, again it is clear that there are higher geopotential height values present out towards the west.  These values, however, extend further to the east, which represents the eastward propagation of Rossby waves.  Lower values of geopotential height are indicated from the 100 to 80-degree longitude, which is associated with the trough.  This is also shifted further east along with the storm motion, again capturing the eastward propagation of Rossby waves. 
+
+![Hovmöller plot with longitude on the x-axis and time on the y-axis.  The shading represents geopotential height in meters.  The diagonal structure shows the downstream propagation of the Rossby waves.  Typically, meridional velocity is also included; however, for the analysis in this study, geopotential heights are adequate](/Figures/Hovmoller.png)
+
+The beginning days of January in 2020 brought about a Rossby wave amplification event, which played a role in both the structure and evolution of the midlatitude jet stream.  The alteration of this jet stream set up a storm event along the southeastern portion of the United States.  This frontal passage could be adequately tracked with the use of 500mb geopotential heights, winds, and vorticity.  This overlay provides details on the key features of this amplification event’s effect on the jet stream and shows how the strong frontal passage developed on January 3rd and January 4th.
+
+## References for Use
+Alex DeCaria. (2021). ESCI 342 lesson 12: Vorticity. Millersville University Vorticity Notes
+European Centre for Medium-Range Weather Forecasts. (2026). Copernicus Climate Data Store
+(CDS). Copernicus Climate Data Store
+Geoffrey K. Vallis. (2017). Atmospheric and oceanic fluid dynamics: Fundamentals and largescale circulation (2nd ed.). Cambridge University Press.
+WPC (2020). Surface analysis archive for January 4, 2020. WPC Surface Analysis Archive 
+
 
